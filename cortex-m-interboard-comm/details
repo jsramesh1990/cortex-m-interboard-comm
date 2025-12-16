@@ -1,0 +1,35 @@
+Key Considerations for C/C++ Interoperability
+Data Alignment: Ensure structures are packed the same way on both ends
+
+c
+#pragma pack(push, 1)
+typedef struct {
+    // members
+} DataPacket;
+#pragma pack(pop)
+Endianness: Cortex-M is typically little-endian, but be consistent
+
+c
+uint32_t swap_endian(uint32_t value) {
+    return ((value >> 24) & 0xFF) |
+           ((value >> 8) & 0xFF00) |
+           ((value << 8) & 0xFF0000) |
+           ((value << 24) & 0xFF000000);
+}
+Error Handling: Implement CRC or checksums
+
+c
+uint8_t calculate_crc(const uint8_t* data, uint8_t length) {
+    uint8_t crc = 0xFF;
+    for (int i = 0; i < length; i++) {
+        crc ^= data[i];
+        for (int j = 0; j < 8; j++) {
+            if (crc & 0x80)
+                crc = (crc << 1) ^ 0x07;
+            else
+                crc <<= 1;
+        }
+    }
+    return crc;
+}
+

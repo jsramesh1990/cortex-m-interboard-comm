@@ -1,0 +1,55 @@
+cortex-m-interboard-comm/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── board1_c/
+│   ├── src/
+│   │   ├── main.c
+│   │   ├── uart.c
+│   │   ├── protocol.c
+│   │   ├── system_stm32f4xx.c
+│   │   └── startup_stm32f401xe.s
+│   ├── inc/
+│   │   ├── uart.h
+│   │   ├── protocol.h
+│   │   └── system_stm32f4xx.h
+│   ├── CMakeLists.txt
+│   └── README.md
+├── board2_cpp/
+│   ├── src/
+│   │   ├── main.cpp
+│   │   ├── uart.cpp
+│   │   ├── protocol.cpp
+│   │   ├── data_handler.cpp
+│   │   ├── system_stm32f4xx.c
+│   │   └── startup_stm32f401xe.s
+│   ├── inc/
+│   │   ├── uart.hpp
+│   │   ├── protocol.hpp
+│   │   ├── data_handler.hpp
+│   │   └── system_stm32f4xx.h
+│   ├── CMakeLists.txt
+│   └── README.md
+├── shared/
+│   ├── inc/
+│   │   └── protocol_common.h
+│   └── docs/
+│       ├── protocol_spec.md
+│       └── wiring_diagram.md
+├── tools/
+│   ├── packet_generator.py
+│   └── serial_monitor.py
+├── tests/
+│   ├── unit_tests/
+│   │   ├── test_protocol.c
+│   │   └── test_protocol.cpp
+│   └── integration/
+│       └── test_communication.py
+├── scripts/
+│   ├── build_all.sh
+│   └── flash_boards.sh
+├── .gitignore
+├── LICENSE
+├── README.md
+├── CONTRIBUTING.md
+└── CMakeLists.txt
