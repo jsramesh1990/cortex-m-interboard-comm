@@ -575,10 +575,6 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 - Provide log files and error messages
 - Use templates for feature requests and bug reports
 
-##  License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ##  Acknowledgments
 
 - **STMicroelectronics** for the STM32 ecosystem and HAL libraries
