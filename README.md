@@ -586,7 +586,6 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ##  Support
 
 - **Documentation**: [Read the docs](docs/)
-- **Email**: js.ramesh1990@gmail.com
 
 ##  Related Projects
 
